@@ -1,5 +1,10 @@
 # Pokemon Eevee & Pikachu
 Welcome to the GitHubSergiSicilia_2B wiki!
+
+***
+Nuevo juego de Pokémon!
+***
+
 ![](https://www.elcorreogallego.es/img/noticias/20190508/pokemonletsgo_900154_manual.jpg)
 <details>
 <summary>Descripción</summary>
@@ -8,5 +13,7 @@ Los símbolos de las carátulas dePokémon Let's Go, Pikachu! y Let's Go, Eevee!
 </details>
 
 [Enlace imagen](http://www.elcorreogallego.es/img/noticias/20190508/pokemonletsgo_900154_manual.jpg)
-*Pikachu
-*Eevee
+
+* Pikachu
+
+* Eevee
