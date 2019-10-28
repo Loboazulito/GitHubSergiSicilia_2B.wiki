@@ -18,3 +18,8 @@ Los símbolos de las carátulas dePokémon Let's Go, Pikachu! y Let's Go, Eevee!
 
 * Eevee
 > Uno de los juegos preferidos de mi primo Juan Alberto! 😀
+
+| Nombre  | Tipo  |
+|:---:|:---:|
+| Eevee  | Normal  |
+| Pikachu  | Eléctrico |
