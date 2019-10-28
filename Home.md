@@ -17,3 +17,4 @@ Los símbolos de las carátulas dePokémon Let's Go, Pikachu! y Let's Go, Eevee!
 * Pikachu
 
 * Eevee
+> Uno de los juegos preferidos de mi primo Juan Alberto! 😀
